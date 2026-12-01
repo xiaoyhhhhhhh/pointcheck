@@ -3,7 +3,7 @@
 一行命令跑通全链，不需要手机也不需要模型 key（用假设备和脚本模型）：
 
 ```powershell
-cd C:\Users\xiaoyh\Desktop\qoder_space\pointcheck\inspect
+cd <拷到哪儿就写到哪儿>\pointcheck\inspect      # 本仓库内的 inspect 目录
 python cli.py demo                      # 假 App 六行表 -> out/demo/report.html
 python tests/test_offline.py            # 58 条离线回归
 python cli.py template --out ../点检表模板.csv
