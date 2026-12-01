@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.example.bankapp" bounds="[0,0][1080,2340]" clickable="false" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false">
+    <node index="0" text="首页" resource-id="com.example.bankapp:id/tab_home" class="android.widget.TextView" package="com.example.bankapp" bounds="[60,200][200,270]" clickable="false" enabled="true" focused="false" scrollable="false" selected="true" checkable="false" checked="false" />
+    <node index="1" text="消息" resource-id="com.example.bankapp:id/tab_message" class="android.widget.TextView" package="com.example.bankapp" bounds="[430,200][570,270]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="2" text="我的" resource-id="com.example.bankapp:id/tab_mine" class="android.widget.TextView" package="com.example.bankapp" bounds="[860,200][960,270]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+  </node>
+</hierarchy>

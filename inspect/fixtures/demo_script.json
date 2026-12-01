@@ -1,0 +1,62 @@
+[
+  {
+    "note": "模型判定（不进通过率）",
+    "system": "你在替人看一眼",
+    "response": "{\"status\":\"PASS\",\"reason\":\"首页图标与文字清晰，未见错位\"}"
+  },
+  {
+    "note": "006 修正：会员中心不存在，改走 以后再说 > 设置 > 关于",
+    "match": "卡住的步骤：tap \"会员中心\"",
+    "response": "{\"steps\":[{\"id\":\"r1\",\"action\":\"tap\",\"find\":\"以后再说\"},{\"id\":\"r2\",\"action\":\"tap\",\"find\":\"设置\"},{\"id\":\"r3\",\"action\":\"tap\",\"find\":\"关于\"}],\"page_signature\":[\"版本\"]}"
+  },
+  {
+    "note": "005 修正：模型仍然只写“编辑”，多候选复现",
+    "match": "卡住的步骤：tap \"编辑\"",
+    "response": "{\"steps\":[{\"id\":\"r1\",\"action\":\"tap\",\"find\":\"编辑\"}],\"page_signature\":[\"已下载\"]}"
+  },
+  {
+    "note": "004 接屏：上一项就跑完在首页，0 步",
+    "match": "接续说明：上一项点检（001）",
+    "response": "{\"steps\":[],\"page_signature\":[\"书架\",\"扫一扫\"]}"
+  },
+  {
+    "note": "003 接屏：上一项已经走到设置页，0 步",
+    "match": "接续说明：上一项点检（002）",
+    "response": "{\"steps\":[],\"page_signature\":[\"推送通知\",\"夜间模式\"]}"
+  },
+  {
+    "note": "005 接屏：已在设置页，只剩一步“编辑”（仍然多候选）",
+    "match": "接续说明：上一项点检（003）",
+    "response": "{\"steps\":[{\"id\":\"s1\",\"action\":\"tap\",\"find\":\"编辑\"}],\"page_signature\":[\"已下载\"]}"
+  },
+  {
+    "note": "001 规划",
+    "match": "首页能看到",
+    "response": "{\"steps\":[{\"id\":\"s1\",\"action\":\"launch\",\"find\":\"com.fake.reader\"},{\"id\":\"s2\",\"action\":\"wait\",\"seconds\":1}],\"page_signature\":[\"书架\",\"扫一扫\"]}"
+  },
+  {
+    "note": "002 规划",
+    "match": "推送开关默认打开",
+    "response": "{\"steps\":[{\"id\":\"s1\",\"action\":\"tap\",\"find\":\"我的\"},{\"id\":\"s2\",\"action\":\"tap\",\"find\":\"以后再说\"},{\"id\":\"s3\",\"action\":\"tap\",\"find\":\"设置\"}],\"page_signature\":[\"推送通知\",\"夜间模式\"]}"
+  },
+  {
+    "note": "003 规划（与 002 同一条路，各自现场规划）",
+    "match": "夜间模式默认关闭",
+    "response": "{\"steps\":[{\"id\":\"s1\",\"action\":\"tap\",\"find\":\"我的\"},{\"id\":\"s2\",\"action\":\"tap\",\"find\":\"以后再说\"},{\"id\":\"s3\",\"action\":\"tap\",\"find\":\"设置\"}],\"page_signature\":[\"推送通知\",\"夜间模式\"]}"
+  },
+  {
+    "note": "004 规划",
+    "match": "首页图标显示正常",
+    "response": "{\"steps\":[{\"id\":\"s1\",\"action\":\"launch\",\"find\":\"com.fake.reader\"}],\"page_signature\":[\"书架\"]}"
+  },
+  {
+    "note": "005 规划",
+    "match": "进入下载列表编辑",
+    "response": "{\"steps\":[{\"id\":\"s1\",\"action\":\"tap\",\"find\":\"我的\"},{\"id\":\"s2\",\"action\":\"tap\",\"find\":\"以后再说\"},{\"id\":\"s3\",\"action\":\"tap\",\"find\":\"设置\"},{\"id\":\"s4\",\"action\":\"tap\",\"find\":\"编辑\"}],\"page_signature\":[\"已下载\"]}"
+  },
+  {
+    "note": "006 首次规划：故意写错一步，触发带屏修正",
+    "match": "显示版本号",
+    "response": "{\"steps\":[{\"id\":\"s1\",\"action\":\"tap\",\"find\":\"我的\"},{\"id\":\"s2\",\"action\":\"tap\",\"find\":\"会员中心\"},{\"id\":\"s3\",\"action\":\"tap\",\"find\":\"设置\"}],\"page_signature\":[\"版本\"]}"
+  }
+]

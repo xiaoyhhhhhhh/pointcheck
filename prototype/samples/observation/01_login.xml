@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.example.bankapp" bounds="[0,0][1080,2340]" clickable="false" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false">
+    <node index="0" text="账户登录" resource-id="com.example.bankapp:id/title" class="android.widget.TextView" package="com.example.bankapp" bounds="[420,180][660,250]" clickable="false" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="1" text="138****8888" resource-id="com.example.bankapp:id/account_input" class="android.widget.EditText" package="com.example.bankapp" bounds="[90,420][990,510]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="2" text="" resource-id="com.example.bankapp:id/password_input" class="android.widget.EditText" package="com.example.bankapp" bounds="[90,540][990,630]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" content-desc="密码" />
+    <node index="3" text="登录" resource-id="com.example.bankapp:id/login_btn" class="android.widget.Button" package="com.example.bankapp" bounds="[90,700][990,800]" clickable="true" enabled="false" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="4" text="忘记密码" resource-id="com.example.bankapp:id/forgot" class="android.widget.TextView" package="com.example.bankapp" bounds="[450,860][630,920]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+  </node>
+</hierarchy>

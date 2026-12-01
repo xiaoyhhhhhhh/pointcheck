@@ -1,0 +1,21 @@
+{
+  "_说明": "复制成 model.json 后改值；也可以准备两份（内网/公网）用 --config 切换。凭据只放环境变量，文件里不写。model.json 已被 .gitignore 排除。",
+  "_内网示例": "形状照交接文档 67106398-readable.md:252-276，具体端点/模型 id 不进仓库，抄的时候填进 model.json",
+  "model": {
+    "protocol": "chat_completions",
+    "endpoint": "https://<内网网关>/model/v1",
+    "model": "<内网模型 id>",
+    "auth": {
+      "header": "<鉴权头名>",
+      "value_env": "POINTCHECK_SIGNATURE",
+      "prefix": ""
+    },
+    "supports_vision": true,
+    "timeout_sec": 60,
+    "max_output_tokens": 2000
+  },
+  "_公网示例": "换这三行即可，代码不动：",
+  "_公网_endpoint": "https://<你的兼容网关>/v1",
+  "_公网_model": "<能吃图的模型 id>",
+  "_公网_auth": "Authorization / POINTCHECK_API_KEY / 'Bearer '"
+}

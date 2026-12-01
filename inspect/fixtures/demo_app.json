@@ -1,0 +1,78 @@
+{
+  "package": "com.fake.reader",
+  "start": "home",
+  "screens": {
+    "home": {
+      "activity": "com.fake.reader/.MainActivity",
+      "nodes": [
+        {"text": "书架", "clazz": "android.widget.TextView", "bounds": [0, 80, 1080, 200]},
+        {"text": "扫一扫", "resource_id": "com.fake.reader:id/btn_scan", "clazz": "android.widget.Button", "clickable": true, "bounds": [80, 320, 320, 440]},
+        {"text": "今日推荐：三体", "clazz": "android.widget.TextView", "bounds": [80, 520, 1000, 600]},
+        {"text": "书架", "clazz": "android.widget.TextView", "clickable": true, "enabled": true, "bounds": [0, 2040, 360, 2160]},
+        {"text": "发现", "clazz": "android.widget.TextView", "clickable": true, "bounds": [360, 2040, 720, 2160]},
+        {"text": "我的", "clazz": "android.widget.TextView", "clickable": true, "bounds": [720, 2040, 1080, 2160]}
+      ],
+      "edges": {"我的": "mine_popup"}
+    },
+    "mine_popup": {
+      "activity": "com.fake.reader/.MineActivity",
+      "nodes": [
+        {"text": "会员首单 5 折", "clazz": "android.widget.TextView", "bounds": [120, 700, 960, 800]},
+        {"text": "立即开通", "resource_id": "com.fake.reader:id/btn_vip", "clickable": true, "bounds": [120, 900, 500, 1020]},
+        {"text": "以后再说", "resource_id": "com.fake.reader:id/btn_close", "clickable": true, "bounds": [560, 900, 960, 1020]}
+      ],
+      "edges": {"以后再说": "mine", "立即开通": "vip"}
+    },
+    "vip": {
+      "activity": "com.fake.reader/.VipActivity",
+      "nodes": [
+        {"text": "支付", "clickable": true, "bounds": [400, 1600, 680, 1720]},
+        {"text": "返回", "clickable": true, "bounds": [40, 80, 200, 180]}
+      ],
+      "edges": {}
+    },
+    "mine": {
+      "activity": "com.fake.reader/.MineActivity",
+      "nodes": [
+        {"text": "小鱼", "clazz": "android.widget.TextView", "bounds": [80, 200, 400, 300]},
+        {"text": "我的收藏", "resource_id": "com.fake.reader:id/menu_fav", "clickable": true, "bounds": [0, 500, 1080, 640]},
+        {"text": "设置", "resource_id": "com.fake.reader:id/menu_settings", "clickable": true, "bounds": [0, 640, 1080, 780]}
+      ],
+      "edges": {"设置": "settings", "我的收藏": "fav"}
+    },
+    "fav": {
+      "activity": "com.fake.reader/.FavActivity",
+      "nodes": [{"text": "还没有收藏", "bounds": [80, 400, 600, 500]}],
+      "edges": {}
+    },
+    "settings": {
+      "activity": "com.fake.reader/.SettingsActivity",
+      "nodes": [
+        {"text": "通知", "clazz": "android.widget.TextView", "bounds": [40, 200, 300, 280]},
+        {"text": "推送通知", "resource_id": "com.fake.reader:id/switch_push", "clazz": "android.widget.Switch", "clickable": true, "checkable": true, "checked": true, "bounds": [40, 320, 1040, 460]},
+        {"text": "夜间模式", "resource_id": "com.fake.reader:id/switch_night", "clazz": "android.widget.Switch", "clickable": true, "checkable": true, "checked": false, "bounds": [40, 460, 1040, 600]},
+        {"text": "下载列表", "resource_id": "com.fake.reader:id/menu_cache", "clickable": true, "bounds": [40, 640, 700, 760]},
+        {"text": "编辑", "resource_id": "com.fake.reader:id/edit_top", "clickable": true, "bounds": [760, 640, 1040, 760]},
+        {"text": "编辑", "resource_id": "com.fake.reader:id/edit_bottom", "clickable": true, "bounds": [760, 800, 1040, 920]},
+        {"text": "关于", "resource_id": "com.fake.reader:id/menu_about", "clickable": true, "bounds": [40, 1000, 1040, 1120]}
+      ],
+      "edges": {"关于": "about", "下载列表": "cache"}
+    },
+    "cache": {
+      "activity": "com.fake.reader/.CacheActivity",
+      "nodes": [
+        {"text": "已下载 6 项", "bounds": [40, 200, 500, 300]},
+        {"text": "清除缓存", "clickable": true, "bounds": [40, 1800, 1040, 1920]}
+      ],
+      "edges": {}
+    },
+    "about": {
+      "activity": "com.fake.reader/.AboutActivity",
+      "nodes": [
+        {"text": "版本 3.2.1", "resource_id": "com.fake.reader:id/tv_version", "bounds": [40, 200, 600, 300]},
+        {"text": "用户协议", "clickable": true, "bounds": [40, 400, 1040, 520]}
+      ],
+      "edges": {}
+    }
+  }
+}

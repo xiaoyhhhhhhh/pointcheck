@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.example.bankapp" bounds="[0,0][1080,2340]" clickable="false" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false">
+    <node index="0" text="首页" resource-id="com.example.bankapp:id/tab_home" class="android.widget.TextView" package="com.example.bankapp" bounds="[60,200][200,270]" clickable="false" enabled="true" focused="true" scrollable="false" selected="true" checkable="false" checked="false" />
+    <node index="1" text="李四" resource-id="com.example.bankapp:id/user_name" class="android.widget.TextView" package="com.example.bankapp" bounds="[90,320][300,390]" clickable="false" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="2" text="扫一扫" resource-id="com.example.bankapp:id/scan_entry" class="android.widget.Button" package="com.example.bankapp" bounds="[810,320][990,420]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" content-desc="扫一扫" />
+    <node index="3" text="转账" resource-id="com.example.bankapp:id/transfer_entry" class="android.widget.Button" package="com.example.bankapp" bounds="[90,480][330,580]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="4" text="生活缴费" resource-id="com.example.bankapp:id/msg_item_1" class="android.widget.TextView" package="com.example.bankapp" bounds="[90,700][990,800]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="5" text="账单提醒" resource-id="com.example.bankapp:id/msg_item_2" class="android.widget.TextView" package="com.example.bankapp" bounds="[90,810][990,910]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="6" text="活动通知" resource-id="com.example.bankapp:id/msg_item_3" class="android.widget.TextView" package="com.example.bankapp" bounds="[90,920][990,1020]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="false" checked="false" />
+    <node index="7" text="" resource-id="com.example.bankapp:id/push_switch" class="android.widget.Switch" package="com.example.bankapp" bounds="[900,1100][990,1160]" clickable="true" enabled="true" focused="false" scrollable="false" selected="false" checkable="true" checked="false" content-desc="推送开关" />
+  </node>
+</hierarchy>
